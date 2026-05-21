@@ -1,0 +1,14 @@
+# Gradle
+.gradle/
+build/
+/app/build/
+
+# Local configuration
+local.properties
+
+# IntelliJ
+*.iml
+.idea/
+
+# Mac
+.DS_Store

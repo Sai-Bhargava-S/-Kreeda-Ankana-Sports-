@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Kreeda Ankana</string>
+    <string name="book_slot">Book Slot</string>
+    <string name="challenge_board">Challenge Board</string>
+    <string name="score_wall">Score Wall</string>
+    <string name="ground_calendar">Ground Calendar</string>
+</resources>
